@@ -1,0 +1,12 @@
+kelas,test,train,valid,total
+bacterial_spot,10,71,19,100
+early_blight,14,66,20,100
+healthy,13,71,16,100
+late_blight,4,70,25,99
+leaf_mold,12,74,16,102
+mosaic_virus,9,70,21,100
+septoria_spot,8,73,19,100
+spotted_spider_mites,10,69,21,100
+target_spot,9,65,26,100
+yellow_leaf_curl,11,72,17,100
+total,100,701,200,1001
