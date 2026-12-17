@@ -1,0 +1,7 @@
+streamlit>=1.57.0
+ultralytics
+pillow
+pandas
+numpy
+altair
+opencv-python-headless
